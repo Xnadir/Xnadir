@@ -22,6 +22,9 @@
 
 | Project | What I've worked on |
 |---|---|
+| <img src="https://github.com/mqttjs.png" width="16" /> **[MQTT.js](https://github.com/mqttjs/MQTT.js/pulls?q=is%3Apr+is%3Amerged+author%3AXnadir)** | Preserved TLS Unix socket paths and fixed validation of publish topics, empty subscription filters and shared subscriptions |
+| <img src="https://github.com/PelicanPlatform.png" width="16" /> **[Pelican](https://github.com/PelicanPlatform/pelican/pull/3985)** | Handled HTTP 202 when a third-party copy starts and checked the progress stream for failures |
+| <img src="https://github.com/uutils.png" width="16" /> **[uutils/findutils](https://github.com/uutils/findutils/pull/1020)** | Fixed how `xargs -l` distinguishes an attached line count from the command to run |
 | <img src="https://github.com/TabularisDB.png" width="16" /> **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis/pulls?q=is%3Apr+author%3AXnadir)** | Copy rows as SQL `UPDATE`, pinned tables and query tabs, shortcut search in Settings, convert selection to a SQL list, SQL splitter (trigger and `BEGIN ATOMIC` bodies), escaped names in generated `CREATE TABLE`, MySQL pagination and filter literal fixes, DML RETURNING results, SQLite trigger body preservation, pasted-data and connection-string parsing fixes |
 | <img src="https://github.com/go-vikunja.png" width="16" /> **[go-vikunja/vikunja](https://github.com/go-vikunja/vikunja/pulls?q=is%3Apr+author%3AXnadir)** | Quick Add Magic: dates, repeats and labels parsed correctly; subtasks from tab-indented lists; attachment sizes |
 | <img src="https://github.com/actualbudget.png" width="16" /> **[actualbudget/actual](https://github.com/actualbudget/actual/pulls?q=is%3Apr+author%3AXnadir)** | Bank file imports for OFX investment accounts, QIF files with blank lines, and CAMT batch entries |
